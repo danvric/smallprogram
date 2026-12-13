@@ -1,20 +1,17 @@
-# Small Program
+# Small Programs
 
-小工具（持续更新）
+A personal collection of small utilities, classroom experiments, and algorithm explorations. This repository is a learning archive rather than a single packaged product.
 
-----
+## Areas
 
-- *这个项目是好久以前做的，刚开github的时候随便开的，现在(2026年10月7日)，继续更新，依旧是一些小工具*
+- `Program/` — an older collection of legacy files. Some items may be incomplete or difficult to reproduce.
+- `课堂抽人/` — a classroom name-selection utility.
+- `各种奇怪算法/` — small experiments inspired by unusual algorithms and demonstrations.
 
-- **这个项目很多代码由AI协助制作**
+Some code in this repository was developed with AI assistance. Review the implementation, dependencies, and behaviour before using or adapting any file.
 
-> 题外话：现在AI发展太快了，我都看不懂他们写代码到底在干嘛，弄一大堆文件，时长又久到离谱，说实话，不能让AI写完整项目，框架也不能写，弄点算法优化、bug修复就行了，思路还是得自己写
+## Status
 
-----
+The projects vary in age, scope, and completeness. There is no single release or compatibility guarantee. Each folder should be treated as an independent experiment unless it documents otherwise.
 
-- [Program文件](./Program) 是个非常老的文件，一开始创建的，我都不知道是干什么的，当时是怎么做出来这么残破的东西的，有了解的小伙伴可以交个issue
-
-- [课堂抽人](./课堂抽人) 创建于 *2026年10月7日* 此项目重启后第一个创建的
-	- 历史渊源：高中的时候就做过这样一个程序，但是因为是python做的，运到班里的电脑上运行不了，我还做了exe封装，结果班里的电脑有很多基础文件都没有，所以这个程序没有问世过
-	
-- [各种奇怪算法](./各种奇怪算法) 这是我最近一年在抖音、b站看到的一些很有趣的很奇怪的算法
+The original Chinese overview is preserved in [README.zh-CN.md](README.zh-CN.md); several folder names and notes remain Chinese.
